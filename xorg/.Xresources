@@ -20,7 +20,6 @@ URxvt.italicFont: xft:Iosevka Comfy:style=Italic:size=14
 URxvt.boldItalicFont: xft:Iosevka Comfy:style=Bold Italic:size=14
 
 st.font: Iosevka Comfy-14
-st.borderpx: 30
 Nsxiv.bar.font: Iosevka Comfy-14
 dmenu.font: Iosevka Comfy-14
 st.alpha: 0.95
@@ -28,13 +27,9 @@ Nsxiv.window.alpha: 0.95
 
 !! Copy Paste
 URxvt.perl-lib: /home/bard/.urxvt/
-URxvt.perl-ext-common: default,keyboard-select,selection-to-clipboard,matcher,resize-font
-! keyboard selection with vim keys
-URxvt.keysym.M-Escape: perl:keyboard-select:activate
-! searching the terminal
-URxvt.keysym.M-s: perl:keyboard-select:searchr
+URxvt.perl-ext-common: default,selection-to-clipboard,resize-font
 ! url browser
-URxvt.url-launcher: librewolf
+URxvt.url-launcher: zen
 URxvt.matcher.button: 1
 ! font sizing
 URxvt.keysym.C-minus:  resize-font:smaller
