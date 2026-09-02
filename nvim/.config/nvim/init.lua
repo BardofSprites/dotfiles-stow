@@ -156,7 +156,7 @@ require("lazy").setup({
 })
 
 -- Colorschemes
-vim.cmd.colorscheme("olive-crt")
+vim.cmd([[colorscheme vim]])
 
 -- --- LSP Setup (native nvim 0.11 API, no lspconfig needed) ---
 -- attach keybinds whenever any LSP connects to a buffer
