@@ -27,7 +27,12 @@ bindsym $mod+Shift+d exec dired_selector
 bindsym $mod+Shift+n exec emacs-launcher
 
 # theme switching
-bindsym $mod+Shift+m exec ~/.local/bin/scripts/theme
+# bindsym $mod+Shift+m exec ~/.local/bin/scripts/theme
+bindsym $mod+Shift+m exec ~/.local/bin/scripts/wallpaper.sh
+
+# voice typing
+bindsym $mod+BackSpace exec whisrs toggle
+bindsym $mod+Shift+BackSpace exec whisrs speak
 
 # adjust volume in PulseAudio
 set $refresh_i3status killall -SIGUSR1 i3status
@@ -61,7 +66,7 @@ bindsym $mod+Tab workspace back_and_forth
 bindsym Print exec $HOME/.local/bin/scripts/maimpick
 
 # audio controls
-bindsym $mod+p exec $term -e alsamixer
+bindsym $mod+p exec $term -e pulsemixer
 bindsym $mod+Ctrl+P exec pavucontrol
 
 # start dmenu
@@ -70,7 +75,7 @@ bindsym $mod+Ctrl+P exec pavucontrol
 bindsym $mod+d exec "dmenu_run -p 'Run: '"
 
 # boomer zooming application
-bindsym $mod+b exec boomer
+bindsym $mod+Shift+b exec boomer
 
 # Reloads i3 configuration
 bindsym $mod+Shift+c reload

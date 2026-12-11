@@ -7,6 +7,7 @@ include ~/.config/i3/winsettings
 include ~/.config/i3/theme.conf
 
 exec --no-startup-id dex --autostart --environment i3
+exec --no-startup-id ~/.local/bin/scripts/i3-swallow-rs
 
 # Use Mouse+$mod to drag floating windows to their wanted position
 floating_modifier $mod
@@ -50,23 +51,4 @@ no_focus [window_role="pop-up"]
 # bar {
 #     position bottom
 #     status_command i3status
-#     colors {
-#         focused_workspace #285577 #285577 #FFFFFF
-#         inactive_workspace #000000 #000000 #2d2d2d
-#     }
-
-#     # status_command SCRIPT_DIR=~/.local/bin/scripts/status/ i3blocks
-#     # colors {
-#     #     # switch these when switching between dark and light mode
-#     #     background $bg
-#     #     statusline $fg
-#     #     # workspaces section
-#     #     #                    border     background  text
-#     #     focused_workspace    $space     $space         $bg
-#     #     inactive_workspace   $bg        $bg            $fg
-#     #     active_workspace     $bg        $bg            $fg
-#     #     urgent_workspace     $red       $red           $bg
-
-#     # }
 # }
-
