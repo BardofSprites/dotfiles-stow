@@ -5,6 +5,7 @@ alias killcomp="killall picom"
 alias kd="killall Discord"
 alias ta="tmux attach"
 alias ts="tmux-sessionizer"
+alias rec="ffmpeg -f x11grab -s 1920x1080 -i :0.0+0+0 out.mp4"
 
 alias neofetch="fastfetch"
 alias clipboard="xclip -selection clipboard"
@@ -58,3 +59,15 @@ alias ls='ls -pv --color=auto --group-directories-first'
 alias lsa='ls -pvA --color=auto --group-directories-first'
 alias lsl='ls -lhpv --color=auto --group-directories-first'
 alias lsla='ls -lhpvA --color=auto --group-directories-first'
+
+alias sync_music="rsync -avuP ~/Nu\ Music\ Library/ seraph:/mnt/music"
+
+# ghostel
+if [[ "$INSIDE_EMACS" = 'ghostel' ]]; then
+    o()  { ghostel_cmd find-file "$@"; }
+    oo() { ghostel_cmd find-file-other-window "$@"; }
+    d() { ghostel_cmd dired "$(cd "${1:-.}" && pwd)"; }
+    g()  { ghostel_cmd magit-status-setup-buffer "$(pwd)"; }
+fi
+
+alias download-book="aria2c -x16 -s16 -k1M"
