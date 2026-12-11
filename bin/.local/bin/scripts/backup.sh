@@ -6,7 +6,6 @@ SOURCE_DIRS=(
     "/home/bard/Documents/"
     "/home/bard/Code/"
     "/home/bard/Notes/"
-    "/home/bard/Playlists/"
     "/home/bard/Repositories/"
     "/home/bard/Music/"
     "/home/bard/Videos/"

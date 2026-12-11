@@ -1,19 +1,45 @@
 #!/usr/bin/env bash
 
-# Define a function to extract RSS feed URL using curl and sed
 extract_rss_url() {
     youtube_channel_url="$1"
     rss_url=$(curl -s "$youtube_channel_url" | sed -n 's/.*title="RSS"\s\+href="\([^"]\+\).*/\1/p')
     echo "$rss_url"
 }
 
-# Add YouTube channel URLs to this array
 youtube_channel_urls=(
-    "https://www.youtube.com/@jvscholz"
-    "https://www.youtube.com/@yerbamatelab/videos"
+    "https://www.youtube.com/@Denshi"
+    "https://www.youtube.com/@CptEdward"
+    "https://www.youtube.com/@EricMurphyxyz"
+    "https://www.youtube.com/@dpacarana"
+    "https://www.youtube.com/@dacctal"
+    "https://www.youtube.com/@code_report"
+    "https://www.youtube.com/@codingwithsphere"
+    "https://www.youtube.com/@Computerphile"
+    "https://www.youtube.com/@Zeibytes"
+    "https://www.youtube.com/@ignanttt"
+    "https://www.youtube.com/@craftzdog"
+    "https://www.youtube.com/@ThePrimeagen"
+    "https://www.youtube.com/@TheVimeagen"
+    "https://www.youtube.com/@Tsoding"
+    "https://www.youtube.com/@TsodingDaily"
+    "https://www.youtube.com/@valigotech"
+    "https://www.youtube.com/@vimjoyer"
+    "https://www.youtube.com/@sylvanfranklin"
+    "https://www.youtube.com/@The-Vestibule"
+    "https://www.youtube.com/@protesilaos"
+    "https://www.youtube.com/@Ionic1k"
+    "https://www.youtube.com/@JoshuaBlais"
+    "https://www.youtube.com/@livnyposting"
+    "https://www.youtube.com/@GavinFreeborn"
+    "https://www.youtube.com/@Bisqwit"
+    "https://www.youtube.com/@BreadOnPenguins"
+    "https://www.youtube.com/@BrodieRobertson"
+    "https://www.youtube.com/@catalyst_42"
+    "https://www.youtube.com/@rossmanngroup"
+    "https://www.youtube.com/@LukeSmithxyz"
+    "https://www.youtube.com/@MashedLinux"
 )
 
-# Loop through the array and extract RSS feed URLs
 for url in "${youtube_channel_urls[@]}"; do
     rss_feed_url=$(extract_rss_url "$url")
     if [ -n "$rss_feed_url" ]; then

@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+
+declare -A abbrevs=(
+    [meweb]="https://bardman.dev"
+    [mecontact]="https://bardman.dev/contact"
+    [meyt]="https://www.youtube.com/@bardmandev"
+    [protweb]="https://protesilaos.com"
+
+    [megit]="https://github.com/BardofSprites/"
+    [homegit]="https://git.bardman.dev"
+    [denote-roam]="https://github.com/BardofSprites/denote-roam"
+)
+
+chosen=$(printf '%s\n' "${!abbrevs[@]}" | sort | dmenu -i)
+
+text_to_copy="${abbrevs[$chosen]}"
+
+if [[ -z "$text_to_copy" ]];then
+    echo "Unknown selection: $chosen" >&2
+    exit 1
+fi
+
+echo -n "$text_to_copy" | xclip -selection clipboard

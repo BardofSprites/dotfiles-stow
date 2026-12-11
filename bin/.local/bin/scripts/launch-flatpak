@@ -18,6 +18,7 @@ declare -A flatpaks=(
     [Steam]="com.valvesoftware.Steam"
     [TeXmacs]="org.texmacs.TeXmacs"
     [Zeal]="org.zealdocs.Zeal"
+    [Baobab]="org.gnome.baobab"
 )
 
 chosen=$(printf '%s\n' "${!flatpaks[@]}" | sort | dmenu -i)
