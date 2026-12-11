@@ -28,13 +28,7 @@ require("lazy").setup({
   { "nvim-telescope/telescope.nvim" },
 
   -- --- Colorschemes ---
-  { "ellisonleao/gruvbox.nvim" },
-  {
-    "vimcolorschemes/olive-crt.nvim",
-    lazy = false,
-    priority = 1000,
-    opts = {},
-  },
+  { "morhetz/gruvbox" },
 
   -- --- File Tree ---
   {
@@ -155,9 +149,6 @@ require("lazy").setup({
   },
 })
 
--- Colorschemes
-vim.cmd([[colorscheme vim]])
-
 -- --- LSP Setup (native nvim 0.11 API, no lspconfig needed) ---
 -- attach keybinds whenever any LSP connects to a buffer
 vim.api.nvim_create_autocmd("LspAttach", {
@@ -205,6 +196,9 @@ vim.lsp.config("tinymist", {
     },
   },
 })
+
+-- Colorscheme
+vim.cmd('colorscheme gruvbox')
 
 vim.lsp.enable("tinymist")
 
