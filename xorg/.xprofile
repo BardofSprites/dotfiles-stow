@@ -1,8 +1,10 @@
 xrandr --dpi 96 &
 xss-lock -- /usr/bin/slock &
 $HOME/.local/bin/scripts/startpage.sh &
-# $HOME/.screenlayout/twomonitors.sh &
+$HOME/.screenlayout/twomonitors.sh &
 picom --daemon &
-$HOME/.cache/wallpaper &
-urxvtd &
-# dwmblocks &
+$HOME/.fehbg &
+xsetroot -cursor_name left_ptr &
+xinput set-prop "Kensington Expert Mouse" "Coordinate Transformation Matrix" 0.5, 0, 0, 0, 0.5, 0, 0, 0, 1 &
+xinput set-prop "Kensington Expert Mouse" "libinput Accel Speed" -0.5 &
+playerctld &
